@@ -52,24 +52,7 @@ engineering_values:
 | **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square) |
 | **Engineering** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
 
-## 03 / How I think about engineering
-
-```mermaid
-flowchart LR
-    A[Understand] --> B[Design]
-    B --> C[Build]
-    C --> D[Validate]
-    D --> E[Improve]
-    E -. Feedback .-> A
-    classDef node fill:#111827,stroke:#64748b,color:#f1f5f9,stroke-width:1px;
-    classDef accent fill:#164e63,stroke:#22d3ee,color:#ecfeff,stroke-width:2px;
-    class A,C,D,E node;
-    class B accent;
-```
-
-Good software starts with understanding the problem, not choosing a framework. I care about clear architecture, thoughtful trade-offs, reproducible results, and continuous learning.
-
-## 04 / Beyond the code
+## 03 / Beyond the code
 
 - 📊 Financial data, quantitative analysis, and machine learning
 - 🧩 Modular architecture, system design, and engineering trade-offs
